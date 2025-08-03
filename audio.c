@@ -16,8 +16,8 @@ uint slice_number;
 // Ping and pong buffers
 #define AUDIO_BUFFER_LENGTH 200
 #define TOP_BUFFER_LENGTH AUDIO_BUFFER_LENGTH * INTERPOLATION_FACTOR
-uint16_t ping_buffer[TOP_BUFFER_LENGTH];
-uint16_t pong_buffer[TOP_BUFFER_LENGTH];
+static uint16_t ping_buffer[TOP_BUFFER_LENGTH];
+static uint16_t pong_buffer[TOP_BUFFER_LENGTH];
 
 // Ping and pong DMA channels
 uint ping_dma_channel;
