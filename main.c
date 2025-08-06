@@ -115,7 +115,7 @@ int main() {
         // Once the pong buffer has filled up, process its samples
         dma_channel_wait_for_finish_blocking(pong_dma_channel);
         for(int i = 0; i < 200; i++) {
-            audio_buffer[i] =  (int16_t)pong_buffer[i] - 2048;
+            audio_buffer[i] = (int16_t)pong_buffer[i] - 2048;
             // audio_buffer[i] *= 16;
         }
         audio_push_samples(audio_buffer);
